@@ -10,7 +10,16 @@ Para poder realizar las gestiones en principio hay que definir:
 Para poder trabajar en dichos elementos deberemos:
 
 1. Configurar Hugo a través de config.toml en la raíz del repo
-2. Agregar los cambios del layout que querramos persistir en las carpetas de la web y no del tema
+2. Agregar los cambios del layout que queramos persistir en las carpetas de la web y no del tema
+
+Una vez hechas las configuraciones, podemos utilizar la línea de comandos para generar una versión del sitio para visualizar.
+Para esto realizaremos:
+
+`hugo server -D`
+
+Esto generará un borrador en memoria del sitio, incluyendo los borradores, y se podrá visualizar en localhost:1313
+Otro parámetro útil es --renderToDisk, que nos generará los archivos a la ruta que indiquemos.
+Esto nos permite, por ejemplo, sacar una copia del archivo sitemap.xml, y aplicarle las personalizaciones que querramos, en vez de usar el autogenerado.
 
 ## Tema
 
@@ -99,9 +108,11 @@ paginate = 5
 
 *Nota:* La parte de lenguajes puede ser modificada, para más detalles, ver en el código.
 
+Para lograr el correcto funcionamiento del sitio es importante validar que el archivo de configuración utilice la indentación correcta.
+
 ## SEO
-Para configurar los componentes de SEO del sitio tenemos varios componentes.
-Definir las taxonomias de maenera explicita, permite definir cuales deben usarse y cuales no.
+Para configurar los componentes de SEO del sitio tenemos varias consideraciones que realizar.
+Definir las taxonomías de manera explicita, permite definir cuales deben usarse y cuales no.
 
 ```
 # Taxonomies // definición de la sección
@@ -110,7 +121,36 @@ Definir las taxonomias de maenera explicita, permite definir cuales deben usarse
    tag = "tags"
 ```
 
+Si no por defecto se utilizan tags y categories.
+También podemos utilizar taxonomías personalizadas que hay que definir en la configuración:
 
 ```
+series = "series"
+```
 
+A la hora de definir taxonomías personalizadas, se debe considerar la forma
+llave singular = valor plural
+Para más información de taxonomías, la documentación de Hugo la puede encontrar [aquí](https://gohugo.io/content-management/taxonomies/)
 
+En mi caso, utilizo tags para mis posteos.
+
+Para que el archivo sitemap.xml sea formado de manera automática de manera correcta, en el archivo config.toml, se debe modificar las siguientes líneas:
+
+```
+baseURL = "https://yoursite.com/"
+canonifyURLs = true
+disableSitemap = false
+[sitemap]
+    changefreq = "monthly"
+    filename = "sitemap.xml"
+    priority = 0.5
+```
+
+El protocolo debe ser incluido en la línea y se recomienda utilizar https, ya que esto otorga mejor ranking en SEO.
+Canonifyurls se utiliza para transformar las urls relativas en absolutas.
+
+Finalemente, habilitaremos la configuraciónpara habilitar los agentes de parseo de los buscadores con la siguiente línea:
+
+`enableRobotsTXT = true`
+
+Para ver más parámetros para hugo, puede consultar [aquí](https://gohugo.io/getting-started/configuration/#all-configuration-settings)
