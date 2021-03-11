@@ -4,7 +4,7 @@ En esta página wiki la idea es documentar el proceso de gestión del blog.
 Y los componentes de dicha gestión.
 Esto se compone de:
 
-- Sitio estático en Hugo
+- [Sitio estático en Hugo](Sitios_estaticos_con_hugo)
 - Cloudflare para gestionar el blog y el hosting
 - Github actions para la automatización del deployment del blog
 - Consideraciones de SEO
