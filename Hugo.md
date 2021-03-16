@@ -21,6 +21,12 @@ Esto generará un borrador en memoria del sitio, incluyendo los borradores, y se
 Otro parámetro útil es --renderToDisk, que nos generará los archivos a la ruta que indiquemos.
 Esto nos permite, por ejemplo, sacar una copia del archivo sitemap.xml, y aplicarle las personalizaciones que querramos, en vez de usar el autogenerado.
 
+Para incorporar nuevo contenido se debe ejecutar:
+
+`hugo new post/post.md` 
+
+De está manera se crea la plantilla para el nuevo posteo de acuerdo a la configuración.
+
 ## Tema
 
 El tema puede ser creado desde 0 por el usuario, o se pueden implementar  temas hechos por usuarios.
