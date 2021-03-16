@@ -14,7 +14,7 @@ Para tener un buen ranking de seo hay dos objetivos separados:
 Lo importante respecto al contenido es que sea relevante y de calidad para la audiencia a la que uno apunta.
 La incorporación de imágenes únicas, contenido desarrollado en profundidad y/o que responde preguntas concretas ayuda a mejorar el ranking.
 Lograr que nos linkeen desde otros sitios también va a ayudar a calificar nuestro sitio, por lo que buscar sinergia con otros creadores de contenido ayuda. Incluso si el medio es es distinto (youtube, un podcast, etc.)
-Finalmente, es importante que el sitio tenga un buen rendimiento, y que los usuarios que llegan al sitio a través del navegador, se queden la mayor cantidad de tiempo posible,
+Finalmente, es importante que el sitio tenga un buen rendimiento, y que los usuarios que llegan al sitio a través del navegador, se queden la mayor cantidad de tiempo posible.
 
 ## Cloudflare
 
